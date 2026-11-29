@@ -371,7 +371,13 @@
   // Expose API to window
   window.bitsharesWallet = provider;
   window.bitshares = provider; // Alias
-  
+
+  // window.bitshares.wallet alias: `window.bitshares.wallet` refers to the same
+  // provider, so `window.bitshares.wallet.request(...)` etc. work for dApps
+  // that probe `window.bitshares.wallet`.
+  provider.wallet = provider;
+  window.bitshares.wallet = provider;
+
   // BeetEOS compatibility
   window.beet = beetCompat;
   // window.scatter intentionally NOT set: Scatter is an EOS wallet with different

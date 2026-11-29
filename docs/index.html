@@ -1835,6 +1835,34 @@
     </div>
   </section>
 
+  <!-- Additional reference: BTS Wallet (xiao93/bts-wallet) -->
+  <section class="spotlight" id="bts-wallet">
+    <div class="container">
+      <div class="spotlight-box">
+        <div class="spotlight-visual">
+          <img src="screenshots/bts-wallet-dapp-test.png" alt="BTS Wallet dApp test page at xiao93.github.io/bts-wallet showing window.bitshares detected, the connect button, transfer and limit order forms, and the full operation form list" loading="lazy" width="1400" height="900">
+        </div>
+        <div class="spotlight-content">
+          <span class="spotlight-eyebrow">Additional reference</span>
+          <h3>BTS Wallet</h3>
+          <p><strong>BTS Wallet</strong> (<a href="https://github.com/xiao93/bts-wallet" target="_blank" rel="noopener">xiao93/bts-wallet</a>) is a BitShares MV3 Chrome extension wallet MVP built with TypeScript, React and LavaMoat. Private keys are decrypted only inside the service worker, transactions are decoded from the signed bytes and shown field by field before approval, and dApps use an origin-scoped <code>window.bitshares</code> provider with no silent signing. It covers all 78 BitShares operations &mdash; 71 signable and 7 virtual &mdash; with strict graphene serialization verified byte-for-byte against a node's <code>get_transaction_hex</code>.</p>
+          <p>It is vendored in this repository at <code>vendor/bts-wallet</code> as a separate, self-contained project; it is not merged into this extension's build. Its live dApp test page is <a href="https://xiao93.github.io/bts-wallet/" target="_blank" rel="noopener">xiao93.github.io/bts-wallet</a> (shown above), which detects the injected <code>window.bitshares</code> provider and exercises transfers, limit orders and every operation form.</p>
+          <div class="code-block">
+            <pre><span class="function">cd</span> vendor/bts-wallet
+<span class="function">npm</span> ci
+<span class="function">npm</span> run build     <span class="comment"># tsc + webpack (LavaMoat + SES) → dist/</span>
+<span class="function">npm</span> test          <span class="comment"># vitest: 227 tests</span></pre>
+          </div>
+          <div class="spotlight-links">
+            <a class="spotlight-link" href="https://github.com/xiao93/bts-wallet" target="_blank" rel="noopener">BTS Wallet on GitHub &#x2197;</a>
+            <a class="spotlight-link" href="https://xiao93.github.io/bts-wallet/" target="_blank" rel="noopener">Live dApp test page &#x2197;</a>
+          </div>
+          <p class="spotlight-note">Independent community project (MIT), vendored as an additional reference &mdash; not audited, and not affiliated with or endorsed by this extension.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- Callout: Why BitShares -->
   <section class="callout">
     <div class="container">
