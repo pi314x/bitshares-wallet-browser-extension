@@ -97,15 +97,13 @@ Unknown or future operations gracefully fall back to a formatted JSON display.
 
 ## Integrations
 
-### BTS Wallet (xiao93/bts-wallet)
+### CubWallet (CubWallet/cubwallet-extension)
 
-This repository vendors [xiao93/bts-wallet](https://github.com/xiao93/bts-wallet) alongside the extension at [`vendor/bts-wallet`](vendor/bts-wallet) — a BitShares MV3 Chrome extension wallet MVP (TypeScript + React + LavaMoat) with strict graphene serialization of all 78 operations, sign-before-confirm rendering, origin-scoped dApp authorization, and a `window.bitshares` dApp provider. It is kept as a separate, self-contained project with its own build (`cd vendor/bts-wallet && npm ci && npm run build`); it is not merged into this extension's build.
+[CubWallet](https://github.com/CubWallet/cubwallet-extension) is a separate, open-source BitShares MV3 Chrome extension wallet (TypeScript + LavaMoat) with an origin-scoped `window.bitshares` dApp provider. It is an independent community project, not part of this repository. Its website: <https://cubwallet.github.io/>
 
-Live dApp test page for BTS Wallet: <https://xiao93.github.io/bts-wallet/>
+Screenshot of CubWallet Trade (<https://cubwallet.github.io/trade/>, English), 1400×900 like the other reference screenshots on the website:
 
-Screenshot of <https://xiao93.github.io/bts-wallet/> (BTS Wallet dApp test page), 1400×900 like the other reference screenshots on the website:
-
-![BTS Wallet dApp test page](./docs/screenshots/bts-wallet-dapp-test.png)
+![CubWallet Trade](./docs/screenshots/cubwallet-trade.png)
 
 Related dApp provider note: this extension injects `window.bitshares.wallet` (alias of `window.bitshares` / `window.bitsharesWallet`) so dApps can detect and use `window.bitshares.wallet`.
 
